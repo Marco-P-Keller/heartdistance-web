@@ -1,0 +1,45 @@
+# HeartDistance
+
+> HeartDistance is a free iPhone app for long-distance couples: send photos and notes straight to your partner's Home Screen, see the distance between you, count down to your next hug and answer a daily question together. No account, no ads.
+
+HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, Switzerland. App Store: https://apps.apple.com/app/id6754918119. Last updated: 2026-12-13.
+
+## Features
+
+- **Photo widget:** the latest photo from your person sits on your Home Screen. They snap, add a few words, send, and it lands in your widget with a notification, without you opening the app.
+- **Distance widget:** how far apart you are, live, in miles or kilometers, on the Home Screen and the Lock Screen. Never on a map.
+- **Pulses and notes:** one tap says “thinking of you”. A pulse or a short note shows up on their widget and Lock Screen.
+- **Question of the day:** a new question for the two of you every day. You see your person's answer once you have given yours.
+- **Countdown:** set the day you will see each other and watch the days tick down, in the app and on a widget.
+- **On my way to you:** start a trip and your person follows you getting closer, live on their Lock Screen and in the Dynamic Island.
+- **Memories:** every photo you send and receive is kept in a private album for the two of you. Look-backs bring back photos from a month or a year ago, and once a year you get your year on one shareable card.
+
+## Price
+
+- **Free:** all widgets listed above, unlimited photos, notes and pulses, the daily question, every thread color. No ads, no time limit.
+- **HeartDistance Plus (optional):** a Memories widget with a new photo from your album every day, extra looks for the photo widget, extra app icons and one free surprise a month. One purchase covers both of you. In the US it costs $2.99 a month, $19.99 a year (with a one-week free trial) or $39.99 once; prices vary by country.
+- **Surprises:** a heart shower, a sealed letter that opens at the time you choose, or a golden heartbeat they feel in their hand. Each is a single purchase ($0.99 in the US).
+
+## Privacy
+
+- No accounts, no ads, no tracking. Only the latest location is stored, rounded to about 100 meters, never a history and never on a map. Data syncs through Apple's iCloud (CloudKit).
+- Privacy policy: https://marco-p-keller.github.io/heartdistance-legal/privacy.html
+
+## FAQ
+
+- **Is HeartDistance free?** Yes. All widgets, unlimited photos, notes and pulses and the daily question are free for both of you, without ads. HeartDistance Plus and surprises are optional purchases.
+- **Does my partner need the app too?** Yes. HeartDistance connects two phones: both of you install it and connect with a 6-character code.
+- **Does my partner need an iPhone?** Today HeartDistance runs on iPhone and iPad. An Android version is in review at Google Play (December 2026); after its release, iPhone and Android can be connected.
+- **Does HeartDistance track my location history?** No. Only your latest location is stored, rounded to about 100 meters, to show the distance between you. There is no history and no map.
+- **Do we need an account?** No. There is no sign-up, no email and no password. You connect with a 6-character code.
+- **How do photos appear on the Home Screen?** Through the HeartDistance photo widget. When your person sends a photo, the widget updates and you get a notification, usually within seconds.
+- **Can I use it with a friend or family member?** Yes. HeartDistance connects any two people who want to feel close, though most people use it as a couple.
+- **Who makes HeartDistance?** Connexa GmbH, a small company in Switzerland.
+
+## Pages
+
+- [Home (English)](https://marco-p-keller.github.io/heartdistance-web/)
+- [Startseite (Deutsch)](https://marco-p-keller.github.io/heartdistance-web/de/)
+- [How to put your partner's photos on your Home Screen](https://marco-p-keller.github.io/heartdistance-web/en/photo-widget-for-couples/)
+- [How to see the distance between you and your partner](https://marco-p-keller.github.io/heartdistance-web/en/distance-widget-for-couples/)
+- [106 questions for long-distance couples](https://marco-p-keller.github.io/heartdistance-web/en/long-distance-relationship-questions/)
