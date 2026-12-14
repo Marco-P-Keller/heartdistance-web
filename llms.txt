@@ -46,4 +46,5 @@ HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, 
 - [Home (italiano)](https://heartdistance.app/it/)
 - [How to put your partner's photos on your Home Screen](https://heartdistance.app/en/photo-widget-for-couples/)
 - [How to see the distance between you and your partner](https://heartdistance.app/en/distance-widget-for-couples/)
+- [Apps for long-distance couples: which kind helps with what](https://heartdistance.app/en/long-distance-relationship-apps/)
 - [106 questions for long-distance couples](https://heartdistance.app/en/long-distance-relationship-questions/)
