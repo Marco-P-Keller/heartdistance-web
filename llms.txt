@@ -2,7 +2,7 @@
 
 > HeartDistance is a free iPhone app for long-distance couples: send photos and notes straight to your partner's Home Screen, see the distance between you, count down to your next hug and answer a daily question together. No account, no ads.
 
-HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, Switzerland. App Store: https://apps.apple.com/app/id6754918119. Last updated: 2026-12-13.
+HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, Switzerland. App Store: https://apps.apple.com/app/id6754918119. Last updated: 2026-12-14.
 
 ## Features
 
@@ -40,6 +40,10 @@ HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, 
 
 - [Home (English)](https://marco-p-keller.github.io/heartdistance-web/)
 - [Startseite (Deutsch)](https://marco-p-keller.github.io/heartdistance-web/de/)
+- [Accueil (français)](https://marco-p-keller.github.io/heartdistance-web/fr/)
+- [Inicio (español)](https://marco-p-keller.github.io/heartdistance-web/es/)
+- [Início (português)](https://marco-p-keller.github.io/heartdistance-web/pt/)
+- [Home (italiano)](https://marco-p-keller.github.io/heartdistance-web/it/)
 - [How to put your partner's photos on your Home Screen](https://marco-p-keller.github.io/heartdistance-web/en/photo-widget-for-couples/)
 - [How to see the distance between you and your partner](https://marco-p-keller.github.io/heartdistance-web/en/distance-widget-for-couples/)
 - [106 questions for long-distance couples](https://marco-p-keller.github.io/heartdistance-web/en/long-distance-relationship-questions/)
