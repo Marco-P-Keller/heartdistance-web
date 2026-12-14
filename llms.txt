@@ -38,12 +38,12 @@ HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, 
 
 ## Pages
 
-- [Home (English)](https://marco-p-keller.github.io/heartdistance-web/)
-- [Startseite (Deutsch)](https://marco-p-keller.github.io/heartdistance-web/de/)
-- [Accueil (français)](https://marco-p-keller.github.io/heartdistance-web/fr/)
-- [Inicio (español)](https://marco-p-keller.github.io/heartdistance-web/es/)
-- [Início (português)](https://marco-p-keller.github.io/heartdistance-web/pt/)
-- [Home (italiano)](https://marco-p-keller.github.io/heartdistance-web/it/)
-- [How to put your partner's photos on your Home Screen](https://marco-p-keller.github.io/heartdistance-web/en/photo-widget-for-couples/)
-- [How to see the distance between you and your partner](https://marco-p-keller.github.io/heartdistance-web/en/distance-widget-for-couples/)
-- [106 questions for long-distance couples](https://marco-p-keller.github.io/heartdistance-web/en/long-distance-relationship-questions/)
+- [Home (English)](https://heartdistance.app/)
+- [Startseite (Deutsch)](https://heartdistance.app/de/)
+- [Accueil (français)](https://heartdistance.app/fr/)
+- [Inicio (español)](https://heartdistance.app/es/)
+- [Início (português)](https://heartdistance.app/pt/)
+- [Home (italiano)](https://heartdistance.app/it/)
+- [How to put your partner's photos on your Home Screen](https://heartdistance.app/en/photo-widget-for-couples/)
+- [How to see the distance between you and your partner](https://heartdistance.app/en/distance-widget-for-couples/)
+- [106 questions for long-distance couples](https://heartdistance.app/en/long-distance-relationship-questions/)

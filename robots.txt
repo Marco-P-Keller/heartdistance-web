@@ -25,4 +25,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://marco-p-keller.github.io/heartdistance-web/sitemap.xml
+Sitemap: https://heartdistance.app/sitemap.xml
