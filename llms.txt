@@ -1,8 +1,8 @@
 # HeartDistance
 
-> HeartDistance is a free iPhone app for long-distance couples: send photos and notes straight to your partner's Home Screen, see the distance between you, count down to your next hug and answer a daily question together. No account, no ads.
+> HeartDistance is a free iPhone and Android app for long-distance couples: send photos and notes straight to your partner's Home Screen, see the distance between you, count down to your next hug and answer a daily question together. No account, no ads.
 
-HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, Switzerland. App Store: https://apps.apple.com/app/id6754918119. Last updated: 2026-12-14.
+HeartDistance is an iPhone, iPad (iOS 17 or later) and Android (8 or later) app made by Connexa GmbH, Switzerland. An iPhone and an Android phone can be paired with each other. App Store: https://apps.apple.com/app/id6754918119. Google Play: https://play.google.com/store/apps/details?id=com.connexa.heartdistance. Last updated: 2026-12-16.
 
 ## Features
 
@@ -29,7 +29,7 @@ HeartDistance is an iPhone and iPad app (iOS 17 or later) made by Connexa GmbH, 
 
 - **Is HeartDistance free?** Yes. All widgets, unlimited photos, notes and pulses and the daily question are free for both of you, without ads. HeartDistance Plus and surprises are optional purchases.
 - **Does my partner need the app too?** Yes. HeartDistance connects two phones: both of you install it and connect with a 6-character code.
-- **Does my partner need an iPhone?** Today HeartDistance runs on iPhone and iPad. An Android version is in review at Google Play (December 2026); after its release, iPhone and Android can be connected.
+- **Does my partner need an iPhone?** No. HeartDistance runs on iPhone, iPad and, since December 2026, on Android (Google Play). An iPhone and an Android phone connect with the same 6-character code and share photos, notes, pulses, the distance and the question of the day. Buying Plus or surprises is iPhone-only for now.
 - **Does HeartDistance track my location history?** No. Only your latest location is stored, rounded to about 100 meters, to show the distance between you. There is no history and no map.
 - **Do we need an account?** No. There is no sign-up, no email and no password. You connect with a 6-character code.
 - **How do photos appear on the Home Screen?** Through the HeartDistance photo widget. When your person sends a photo, the widget updates and you get a notification, usually within seconds.
